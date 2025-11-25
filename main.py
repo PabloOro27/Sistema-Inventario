@@ -7,8 +7,8 @@ os.environ["QT_QPA_PLATFORM"] = "windows:darkmode=0"
 # Archivo principal para ejecutar el sistema
 
 import sys
-from PyQt6.QtWidgets import QApplication, QMessageBox
-from vista import VistaPrincipal
+from PyQt6.QtWidgets import QApplication, QMessageBox, QDialog
+from vista import VistaPrincipal, VentanaLogin
 from modelo import ConexionDB
 from controlador import (
     ClienteControlador,
@@ -27,6 +27,13 @@ from controlador import (
 def main():
     app = QApplication(sys.argv)
     
+    # Ventana Login
+    login = VentanaLogin()
+    if login.exec() != QDialog.DialogCode.Accepted:
+        sys.exit(0)
+        
+    usuario = login.obtenerUsuario()
+
     # Crear conexion a la base de datos
     conexionDB = ConexionDB()
     

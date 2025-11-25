@@ -15,9 +15,11 @@ from .widgetConsultaVentas import WidgetConsultaVentas
 from .widgetConsultaCompras import WidgetConsultaCompras
 from .widgetCierreCaja import WidgetCierreCaja
 from .widgetReportes import WidgetReportes
+from .ventanaLogin import VentanaLogin
 
 __all__ = [
     'VistaPrincipal',
+    'VentanaLogin',
     'WidgetClientes',
     'DialogoCliente',
     'WidgetEmpleados',

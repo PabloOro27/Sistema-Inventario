@@ -1863,6 +1863,10 @@
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoProveedor.py',
    'PYMODULE'),
+  ('vista.ventanaLogin',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\ventanaLogin.py',
+   'PYMODULE'),
   ('vista.vista',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema Inventario\\vista\\vista.py',

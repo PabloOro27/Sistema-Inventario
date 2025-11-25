@@ -42,6 +42,10 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\vista\\ui\\dialogoProveedor.ui',
    'DATA'),
+  ('vista\\ui\\ventanaLogin.ui',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\ui\\ventanaLogin.ui',
+   'DATA'),
   ('vista\\ui\\ventanaPrincipal.ui',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
@@ -802,11 +806,11 @@
   ('_colorize',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
    'PYMODULE'),
-  ('_py_abc',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
-   'PYMODULE'),
   ('stringprep',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
    'PYMODULE'),
   ('tracemalloc',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
@@ -2122,6 +2126,10 @@
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema Inventario\\vista\\__init__.py',
    'PYMODULE'),
+  ('vista.ventanaLogin',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\ventanaLogin.py',
+   'PYMODULE'),
   ('vista.vista',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema Inventario\\vista\\vista.py',
@@ -2134,25 +2142,45 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\opengl32sw.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+  ('PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+  ('PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qpdf.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -2164,50 +2192,30 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
+  ('PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\styles\\qmodernwindowsstyle.dll',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -2330,21 +2338,8 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\QtWidgets.pyd',
    'EXTENSION'),
-  ('api-ms-win-crt-conio-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
-   'BINARY'),
   ('api-ms-win-crt-filesystem-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-crt-string-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-string-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-crt-environment-l1-1-0.dll',
-   'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-crt-heap-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-convert-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
@@ -2352,14 +2347,27 @@
   ('api-ms-win-crt-runtime-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-crt-stdio-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
-   'BINARY'),
   ('api-ms-win-crt-math-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-math-l1-1-0.dll',
    'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
   ('api-ms-win-crt-time-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-crt-process-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-process-l1-1-0.dll',
@@ -2367,44 +2375,44 @@
   ('VCRUNTIME140.dll',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140.dll',
    'BINARY'),
-  ('api-ms-win-crt-locale-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\bin\\Qt6Gui.dll',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Core.dll',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Core.dll',
    'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+   'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Svg.dll',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Svg.dll',
    'BINARY'),
-  ('api-ms-win-crt-utility-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
-   'BINARY'),
   ('VCRUNTIME140_1.dll',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\MSVCP140.dll',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Pdf.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Network.dll',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Network.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\MSVCP140.dll',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140.dll',
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Widgets.dll',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -2439,11 +2447,6 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
-   'BINARY'),
   ('PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
@@ -2452,61 +2455,60 @@
   ('api-ms-win-core-synch-l1-2-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-synch-l1-2-0.dll',
    'BINARY'),
+  ('PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
+   'BINARY'),
   ('api-ms-win-core-handle-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-handle-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-processthreads-l1-1-0.dll',
-   'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-memory-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-heap-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-string-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-string-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-file-l2-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l2-1-0.dll',
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-heap-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-processthreads-l1-1-1.dll',
    'C:\\Program '
    'Files\\Java\\jdk-21\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
    'BINARY'),
-  ('api-ms-win-core-synch-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-synch-l1-1-0.dll',
-   'BINARY'),
   ('api-ms-win-core-fibers-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-fibers-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-debug-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l1-2-0.dll',
    'BINARY'),
-  ('api-ms-win-core-memory-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-synch-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-console-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-console-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-util-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-util-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-localization-l1-2-0.dll',
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
    'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-timezone-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-processenvironment-l1-1-0.dll',
    'C:\\Program '
    'Files\\Java\\jdk-21\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
-   'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-namedpipe-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-localization-l1-2-0.dll',
    'BINARY'),
   ('api-ms-win-core-profile-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-profile-l1-1-0.dll',
@@ -2515,25 +2517,31 @@
    'C:\\Program '
    'Files\\Java\\jdk-21\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-file-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l1-1-0.dll',
-   'BINARY'),
-  ('api-ms-win-core-interlocked-l1-1-0.dll',
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
    'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-sysinfo-l1-1-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-console-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-file-l1-2-0.dll',
-   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l1-2-0.dll',
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-util-l1-1-0.dll',
    'BINARY'),
-  ('api-ms-win-core-errorhandling-l1-1-0.dll',
-   'C:\\Program '
-   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-debug-l1-1-0.dll',
    'BINARY'),
   ('api-ms-win-core-datetime-l1-1-0.dll',
    'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-21\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-21\\bin\\api-ms-win-core-file-l1-1-0.dll',
    'BINARY')],
  [],
  [],
@@ -2560,6 +2568,10 @@
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\vista\\ui\\dialogoProveedor.ui',
+   'DATA'),
+  ('vista\\ui\\ventanaLogin.ui',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\ui\\ventanaLogin.ui',
    'DATA'),
   ('vista\\ui\\ventanaPrincipal.ui',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -2617,16 +2629,6 @@
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema Inventario\\vista\\ui\\widgetVentas.ui',
    'DATA'),
-  ('PyQt6\\uic\\widget-plugins\\qscintilla.py',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qscintilla.py',
-   'DATA'),
-  ('PyQt6\\uic\\widget-plugins\\qtwebenginewidgets.py',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qtwebenginewidgets.py',
-   'DATA'),
   ('PyQt6\\uic\\widget-plugins\\qtopenglwidgets.py',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
@@ -2636,6 +2638,21 @@
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qaxcontainer.py',
+   'DATA'),
+  ('PyQt6\\uic\\widget-plugins\\qscintilla.py',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qscintilla.py',
+   'DATA'),
+  ('PyQt6\\uic\\widget-plugins\\qtcharts.py',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qtcharts.py',
+   'DATA'),
+  ('PyQt6\\uic\\widget-plugins\\qtwebenginewidgets.py',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qtwebenginewidgets.py',
    'DATA'),
   ('PyQt6\\uic\\widget-plugins\\qtquickwidgets.py',
    'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -2647,470 +2664,285 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qtprintsupport.py',
    'DATA'),
-  ('PyQt6\\uic\\widget-plugins\\qtcharts.py',
-   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\widget-plugins\\qtcharts.py',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+  ('PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ca.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_pl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_fr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_en.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_en.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_da.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_da.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_uk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_uk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_en.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_en.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_fi.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fi.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_es.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_es.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_gd.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_help_ka.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ka.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_es.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_sv.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ka.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ka.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_en.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_en.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ka.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ka.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_hr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lg.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ca.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ca.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_it.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_it.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_cs.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_cs.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_nl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_gl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_gl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ja.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ja.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ko.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_da.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_da.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_cs.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_cs.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_de.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_de.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_uk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_uk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_it.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_it.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_fa.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fa.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sv.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_nn.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_hu.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_it.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_it.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ja.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ja.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lt.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lt.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fa.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fa.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ko.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lv.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sv.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ru.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_tr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_tr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_sk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_de.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_de.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_hu.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_tr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_tr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_de.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_de.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_nn.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ko.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ar.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ar.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_he.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_he.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_gd.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_gd.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_hu.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_nl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_tr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_tr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_uk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_uk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ru.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_nl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ca.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ca.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_hr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_pl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ar.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ar.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_es.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_es.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_nn.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_lv.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ru.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fi.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fi.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_bg.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_bg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_bg.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_bg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_hr.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_lg.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sk.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ja.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ja.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_pl.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_cs.qm',
-   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
-   'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_es.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
    'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_cs.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_nn.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hu.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_it.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_en.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
+   'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_bg.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_bg.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_he.qm',
+  ('PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_es.qm',
+  ('PyQt6\\Qt6\\translations\\qt_en.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_es.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_en.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_de.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ko.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sv.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_hr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lg.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fa.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fa.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_da.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
@@ -3122,98 +2954,224 @@
    'de software II\\Proyecto\\Sistema '
    'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gl.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_lg.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lg.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+  ('PyQt6\\Qt6\\translations\\qt_nl.qm',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
-   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ja.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_tr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lv.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ka.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lt.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_es.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_nn.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ja.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ru.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_bg.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fi.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_he.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ca.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fi.qm',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fi.qm',
    'DATA'),
   ('base_library.zip',
    'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
    'de software II\\Proyecto\\Sistema '
    'Inventario\\build\\SistemaInventario\\base_library.zip',
    'DATA')],
- [('copyreg',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copyreg.py',
-   'PYMODULE'),
-  ('enum',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
-   'PYMODULE'),
-  ('keyword',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
-   'PYMODULE'),
-  ('_collections_abc',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
-   'PYMODULE'),
-  ('operator',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
-   'PYMODULE'),
-  ('posixpath',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
-   'PYMODULE'),
-  ('linecache',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
-   'PYMODULE'),
-  ('re._parser',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py',
-   'PYMODULE'),
-  ('re._constants',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py',
-   'PYMODULE'),
-  ('re._compiler',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py',
-   'PYMODULE'),
-  ('re._casefix',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_casefix.py',
-   'PYMODULE'),
-  ('re',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
-   'PYMODULE'),
-  ('collections',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
+ [('sre_compile',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
    'PYMODULE'),
   ('locale',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
    'PYMODULE'),
-  ('traceback',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
-   'PYMODULE'),
-  ('sre_parse',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
-   'PYMODULE'),
-  ('reprlib',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
+  ('io',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
    'PYMODULE'),
   ('sre_constants',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_constants.py',
    'PYMODULE'),
-  ('genericpath',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
+  ('types',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\types.py',
    'PYMODULE'),
-  ('ntpath',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
+  ('_weakrefset',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
    'PYMODULE'),
-  ('codecs',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
-   'PYMODULE'),
-  ('heapq',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
-   'PYMODULE'),
-  ('abc',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
+  ('traceback',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
    'PYMODULE'),
   ('weakref',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
-   'PYMODULE'),
-  ('functools',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
-   'PYMODULE'),
-  ('sre_compile',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
    'PYMODULE'),
   ('encodings.zlib_codec',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\zlib_codec.py',
@@ -3581,20 +3539,74 @@
   ('encodings',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\__init__.py',
    'PYMODULE'),
-  ('_weakrefset',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
+  ('keyword',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
    'PYMODULE'),
-  ('io',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
+  ('heapq',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
+   'PYMODULE'),
+  ('stat',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
+   'PYMODULE'),
+  ('abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
+   'PYMODULE'),
+  ('ntpath',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
+   'PYMODULE'),
+  ('collections',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
+   'PYMODULE'),
+  ('re._parser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py',
+   'PYMODULE'),
+  ('re._constants',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py',
+   'PYMODULE'),
+  ('re._compiler',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py',
+   'PYMODULE'),
+  ('re._casefix',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_casefix.py',
+   'PYMODULE'),
+  ('re',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
+   'PYMODULE'),
+  ('sre_parse',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
+   'PYMODULE'),
+  ('copyreg',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copyreg.py',
+   'PYMODULE'),
+  ('_collections_abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
+   'PYMODULE'),
+  ('linecache',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
+   'PYMODULE'),
+  ('functools',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
+   'PYMODULE'),
+  ('reprlib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
+   'PYMODULE'),
+  ('genericpath',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
    'PYMODULE'),
   ('warnings',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
    'PYMODULE'),
-  ('types',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\types.py',
+  ('operator',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
    'PYMODULE'),
-  ('stat',
-   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
+  ('posixpath',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
+   'PYMODULE'),
+  ('enum',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
+   'PYMODULE'),
+  ('codecs',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
    'PYMODULE'),
   ('os',
    'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\os.py',

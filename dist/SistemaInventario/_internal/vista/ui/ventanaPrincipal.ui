@@ -405,6 +405,16 @@
          <widget class="QWidget" name="pageInicio">
           <layout class="QVBoxLayout" name="verticalLayout_3">
            <item>
+            <widget class="QLabel" name="label">
+             <property name="text">
+              <string/>
+             </property>
+             <property name="pixmap">
+              <pixmap>../../../../../../../../../Downloads/logoTiendaLosChinos.jpg</pixmap>
+             </property>
+            </widget>
+           </item>
+           <item>
             <widget class="QLabel" name="lblBienvenida">
              <property name="text">
               <string>Bienvenido al Sistema de Inventario</string>
