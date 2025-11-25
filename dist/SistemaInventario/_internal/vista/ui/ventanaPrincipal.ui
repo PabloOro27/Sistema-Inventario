@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Sistema de Inventario</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    /* Estilos globales */
+    QMainWindow {
+        background-color: #E8F0FE;
+    }
+    
+    /* Menu lateral */
+    QListWidget#menuLateral {
+        background-color: #AB1A2D;
+        color: white;
+        border: none;
+        font-size: 14px;
+        outline: none;
+    }
+    
+    QListWidget#menuLateral::item {
+        padding: 12px 20px;
+        border-left: 3px solid transparent;
+    }
+    
+    QListWidget#menuLateral::item:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-left-color: #E4A60E;
+    }
+    
+    QListWidget#menuLateral::item:selected {
+        background-color: rgba(255, 255, 255, 0.15);
+        border-left-color: #E4A60E;
+        font-weight: bold;
+    }
+    
+    /* Header del menu */
+    QLabel#lblTitulo {
+        background-color: #000000;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 20px;
+    }
+    
+    QLabel#lblVersion {
+        background-color: #000000;
+        color: #CED4DA;
+        font-size: 12px;
+        padding: 5px 20px;
+    }
+    
+    /* Barra superior */
+    QWidget#barrasuperior {
+        background-color: white;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    QLabel#lblTituloPagina {
+        color: #000000;
+        font-size: 20px;
+        font-weight: 600;
+    }
+    
+    QLabel#lblUsuario {
+        color: #6C757D;
+        font-size: 14px;
+    }
+    
+    /* Area de contenido */
+    QWidget#areaContenido {
+        background-color: white;
+        border-radius: 8px;
+    }
+    
+    /* Botones */
+    QPushButton {
+        background-color: #AB1A2D;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: 10px 20px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    
+    QPushButton:hover {
+        background-color: #8B1524;
+    }
+    
+    QPushButton:pressed {
+        background-color: #6B0F1A;
+    }
+    
+    QPushButton#btnSecundario {
+        background-color: #6C757D;
+    }
+    
+    QPushButton#btnSecundario:hover {
+        background-color: #5a6268;
+    }
+    
+    /* Campos de entrada */
+    QLineEdit, QTextEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit {
+        border: 1px solid #CED4DA;
+        border-radius: 4px;
+        padding: 8px;
+        font-size: 14px;
+        background-color: white;
+    }
+    
+    QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+        border: 1px solid #AB1A2D;
+        outline: none;
+    }
+    
+    /* Tablas */
+    QTableWidget {
+        background-color: white;
+        border: none;
+        gridline-color: #E8F0FE;
+        font-size: 14px;
+    }
+    
+    QTableWidget::item {
+        padding: 10px;
+        border-bottom: 1px solid #E8F0FE;
+    }
+    
+    QTableWidget::item:selected {
+        background-color: #E8F0FE;
+        color: #000000;
+    }
+    
+    QHeaderView::section {
+        background-color: #000000;
+        color: white;
+        padding: 12px;
+        border: none;
+        font-weight: 600;
+        font-size: 13px;
+    }
+    
+    /* Labels */
+    QLabel {
+        color: #000000;
+        font-size: 14px;
+    }
+    
+    /* GroupBox */
+    QGroupBox {
+        border: 1px solid #CED4DA;
+        border-radius: 4px;
+        margin-top: 10px;
+        padding-top: 15px;
+        font-weight: 600;
+    }
+    
+    QGroupBox::title {
+        subcontrol-origin: margin;
+        subcontrol-position: top left;
+        padding: 0 5px;
+        color: #000000;
+    }
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout" stretch="0,1">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QWidget" name="widgetMenuLateral" native="true">
+      <property name="minimumSize">
+       <size>
+        <width>250</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>250</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lblTitulo">
+         <property name="text">
+          <string>SISTEMA DE INVENTARIO</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lblVersion">
+         <property name="text">
+          <string>Version 1.0</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QListWidget" name="menuLateral">
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Plain</enum>
+         </property>
+         <item>
+          <property name="text">
+           <string>CATALOGOS</string>
+          </property>
+          <property name="flags">
+           <set>ItemIsEnabled</set>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Clientes</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Empleados</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Proveedores</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Categorias</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Productos</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>OPERACIONES</string>
+          </property>
+          <property name="flags">
+           <set>ItemIsEnabled</set>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Registrar Venta</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Registrar Compra</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Consultar Ventas</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Consultar Compras</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Cierre de Caja</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>REPORTES</string>
+          </property>
+          <property name="flags">
+           <set>ItemIsEnabled</set>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>  Ver Reportes</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="widgetContenidoPrincipal" native="true">
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QWidget" name="barraSuper ior" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>60</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>60</height>
+          </size>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_2">
+          <item>
+           <widget class="QLabel" name="lblTituloPagina">
+            <property name="text">
+             <string>Gestion de Clientes</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="lblUsuario">
+            <property name="text">
+             <string>Usuario: Administrador | Fecha: 20/11/2024</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QStackedWidget" name="stackedWidget">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="pageInicio">
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QLabel" name="lblBienvenida">
+             <property name="text">
+              <string>Bienvenido al Sistema de Inventario</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

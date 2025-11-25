@@ -1,0 +1,2002 @@
+('C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria de '
+ 'software II\\Proyecto\\Sistema '
+ 'Inventario\\build\\SistemaInventario\\PYZ-00.pyz',
+ [('PIL',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\__init__.py',
+   'PYMODULE'),
+  ('PIL.AvifImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\AvifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BlpImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\BlpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BmpImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\BmpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BufrStubImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\BufrStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ExifTags.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\Image.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageChops.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageColor.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageFile.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageFilter.py',
+   'PYMODULE'),
+  ('PIL.ImageMath',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageMath.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageMode.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageOps.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageShow.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageTk.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImageWin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PdfParser.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\TiffTags.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\_binary.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\_deprecate.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\_typing.py',
+   'PYMODULE'),
+  ('PIL._util',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\_util.py',
+   'PYMODULE'),
+  ('PIL._version',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\_version.py',
+   'PYMODULE'),
+  ('PIL.features',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PIL\\features.py',
+   'PYMODULE'),
+  ('PyQt6',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\__init__.py',
+   'PYMODULE'),
+  ('PyQt6.uic',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\__init__.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\__init__.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.as_string',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\as_string.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.compiler',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\compiler.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.indenter',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\indenter.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.misc',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\misc.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.proxy_metaclass',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\proxy_metaclass.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.qobjectcreator',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\qobjectcreator.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Compiler.qtproxies',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Compiler\\qtproxies.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Loader',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Loader\\__init__.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Loader.loader',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Loader\\loader.py',
+   'PYMODULE'),
+  ('PyQt6.uic.Loader.qobjectcreator',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\Loader\\qobjectcreator.py',
+   'PYMODULE'),
+  ('PyQt6.uic.compile_ui',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\compile_ui.py',
+   'PYMODULE'),
+  ('PyQt6.uic.enum_map',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\enum_map.py',
+   'PYMODULE'),
+  ('PyQt6.uic.exceptions',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\exceptions.py',
+   'PYMODULE'),
+  ('PyQt6.uic.icon_cache',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\icon_cache.py',
+   'PYMODULE'),
+  ('PyQt6.uic.load_ui',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\load_ui.py',
+   'PYMODULE'),
+  ('PyQt6.uic.objcreator',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\objcreator.py',
+   'PYMODULE'),
+  ('PyQt6.uic.properties',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\properties.py',
+   'PYMODULE'),
+  ('PyQt6.uic.ui_file',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\ui_file.py',
+   'PYMODULE'),
+  ('PyQt6.uic.uiparser',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyQt6\\uic\\uiparser.py',
+   'PYMODULE'),
+  ('__future__',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\__future__.py',
+   'PYMODULE'),
+  ('_aix_support',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_aix_support.py',
+   'PYMODULE'),
+  ('_colorize',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_compression',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compression.py',
+   'PYMODULE'),
+  ('_ios_support',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_ios_support.py',
+   'PYMODULE'),
+  ('_markupbase',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_markupbase.py',
+   'PYMODULE'),
+  ('_opcode_metadata',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_opcode_metadata.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_pydatetime',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydatetime.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_pyi_rth_utils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyInstaller\\fake-modules\\_pyi_rth_utils\\__init__.py',
+   'PYMODULE'),
+  ('_pyi_rth_utils.qt',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\PyInstaller\\fake-modules\\_pyi_rth_utils\\qt.py',
+   'PYMODULE'),
+  ('_pyrepl',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\__init__.py',
+   'PYMODULE'),
+  ('_pyrepl.pager',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\pager.py',
+   'PYMODULE'),
+  ('_strptime',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('argparse',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ast.py',
+   'PYMODULE'),
+  ('asyncio',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\__init__.py',
+   'PYMODULE'),
+  ('asyncio.base_events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\events.py',
+   'PYMODULE'),
+  ('asyncio.exceptions',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\futures.py',
+   'PYMODULE'),
+  ('asyncio.locks',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\locks.py',
+   'PYMODULE'),
+  ('asyncio.log',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\log.py',
+   'PYMODULE'),
+  ('asyncio.mixins',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\mixins.py',
+   'PYMODULE'),
+  ('asyncio.proactor_events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\queues.py',
+   'PYMODULE'),
+  ('asyncio.runners',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\runners.py',
+   'PYMODULE'),
+  ('asyncio.selector_events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\sslproto.py',
+   'PYMODULE'),
+  ('asyncio.staggered',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\streams.py',
+   'PYMODULE'),
+  ('asyncio.subprocess',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\tasks.py',
+   'PYMODULE'),
+  ('asyncio.threads',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\threads.py',
+   'PYMODULE'),
+  ('asyncio.timeouts',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\timeouts.py',
+   'PYMODULE'),
+  ('asyncio.transports',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\trsock.py',
+   'PYMODULE'),
+  ('asyncio.unix_events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\base64.py',
+   'PYMODULE'),
+  ('bdb',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bdb.py',
+   'PYMODULE'),
+  ('bisect',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('charset_normalizer',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer.api',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\api.py',
+   'PYMODULE'),
+  ('charset_normalizer.cd',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\cd.py',
+   'PYMODULE'),
+  ('charset_normalizer.constant',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\constant.py',
+   'PYMODULE'),
+  ('charset_normalizer.legacy',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\legacy.py',
+   'PYMODULE'),
+  ('charset_normalizer.models',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\models.py',
+   'PYMODULE'),
+  ('charset_normalizer.utils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\utils.py',
+   'PYMODULE'),
+  ('charset_normalizer.version',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\charset_normalizer\\version.py',
+   'PYMODULE'),
+  ('cmd',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\cmd.py',
+   'PYMODULE'),
+  ('code',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\code.py',
+   'PYMODULE'),
+  ('codeop',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codeop.py',
+   'PYMODULE'),
+  ('colorsys',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\colorsys.py',
+   'PYMODULE'),
+  ('concurrent',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('contextlib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('controlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\controlador\\__init__.py',
+   'PYMODULE'),
+  ('controlador.categoriaControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\categoriaControlador.py',
+   'PYMODULE'),
+  ('controlador.cierreCajaControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\cierreCajaControlador.py',
+   'PYMODULE'),
+  ('controlador.clienteControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\clienteControlador.py',
+   'PYMODULE'),
+  ('controlador.compraControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\compraControlador.py',
+   'PYMODULE'),
+  ('controlador.consultaCompraControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\consultaCompraControlador.py',
+   'PYMODULE'),
+  ('controlador.consultaVentaControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\consultaVentaControlador.py',
+   'PYMODULE'),
+  ('controlador.empleadoControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\empleadoControlador.py',
+   'PYMODULE'),
+  ('controlador.productoControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\productoControlador.py',
+   'PYMODULE'),
+  ('controlador.proveedorControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\proveedorControlador.py',
+   'PYMODULE'),
+  ('controlador.reporteControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\reporteControlador.py',
+   'PYMODULE'),
+  ('controlador.ventaControlador',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\controlador\\ventaControlador.py',
+   'PYMODULE'),
+  ('copy',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py',
+   'PYMODULE'),
+  ('csv',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\csv.py',
+   'PYMODULE'),
+  ('ctypes',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes._aix',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\_aix.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('ctypes.macholib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dyld',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\dyld.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dylib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\dylib.py',
+   'PYMODULE'),
+  ('ctypes.macholib.framework',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\framework.py',
+   'PYMODULE'),
+  ('ctypes.util',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\util.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('decimal',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('difflib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\difflib.py',
+   'PYMODULE'),
+  ('dis',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dis.py',
+   'PYMODULE'),
+  ('doctest',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\doctest.py',
+   'PYMODULE'),
+  ('email',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fnmatch.py',
+   'PYMODULE'),
+  ('fractions',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('getpass',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getpass.py',
+   'PYMODULE'),
+  ('gettext',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('glob',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\glob.py',
+   'PYMODULE'),
+  ('gzip',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('hashlib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('hmac',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hmac.py',
+   'PYMODULE'),
+  ('html',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\__init__.py',
+   'PYMODULE'),
+  ('html.entities',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\entities.py',
+   'PYMODULE'),
+  ('html.parser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\parser.py',
+   'PYMODULE'),
+  ('http',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('http.server',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\server.py',
+   'PYMODULE'),
+  ('importlib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._functional',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_functional.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ipaddress.py',
+   'PYMODULE'),
+  ('json',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('logging',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('modelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\__init__.py',
+   'PYMODULE'),
+  ('modelo.categoriaModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\categoriaModelo.py',
+   'PYMODULE'),
+  ('modelo.cierreCajaModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\cierreCajaModelo.py',
+   'PYMODULE'),
+  ('modelo.clienteModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\clienteModelo.py',
+   'PYMODULE'),
+  ('modelo.compraModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\compraModelo.py',
+   'PYMODULE'),
+  ('modelo.conexion',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\conexion.py',
+   'PYMODULE'),
+  ('modelo.empleadoModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\empleadoModelo.py',
+   'PYMODULE'),
+  ('modelo.productoModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\productoModelo.py',
+   'PYMODULE'),
+  ('modelo.proveedorModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\proveedorModelo.py',
+   'PYMODULE'),
+  ('modelo.reporteModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\reporteModelo.py',
+   'PYMODULE'),
+  ('modelo.ventaModelo',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\modelo\\ventaModelo.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\nturl2path.py',
+   'PYMODULE'),
+  ('numbers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('opcode',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('pathlib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\__init__.py',
+   'PYMODULE'),
+  ('pathlib._abc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py',
+   'PYMODULE'),
+  ('pathlib._local',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py',
+   'PYMODULE'),
+  ('pdb',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pdb.py',
+   'PYMODULE'),
+  ('pickle',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pkgutil',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pkgutil.py',
+   'PYMODULE'),
+  ('platform',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\platform.py',
+   'PYMODULE'),
+  ('pprint',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('py_compile',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('pydoc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc.py',
+   'PYMODULE'),
+  ('pydoc_data',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\__init__.py',
+   'PYMODULE'),
+  ('pydoc_data.topics',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\topics.py',
+   'PYMODULE'),
+  ('queue',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\queue.py',
+   'PYMODULE'),
+  ('quopri',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\random.py',
+   'PYMODULE'),
+  ('reportlab',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.areas',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\areas.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.legends',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\legends.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.piecharts',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\piecharts.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.textlabels',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\textlabels.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.utils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\utils.py',
+   'PYMODULE'),
+  ('reportlab.graphics.charts.utils3d',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\charts\\utils3d.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPDF',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPDF.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPM',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPM.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderPS',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderPS.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderSVG',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderSVG.py',
+   'PYMODULE'),
+  ('reportlab.graphics.renderbase',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\renderbase.py',
+   'PYMODULE'),
+  ('reportlab.graphics.shapes',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\shapes.py',
+   'PYMODULE'),
+  ('reportlab.graphics.testshapes',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\testshapes.py',
+   'PYMODULE'),
+  ('reportlab.graphics.transform',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\transform.py',
+   'PYMODULE'),
+  ('reportlab.graphics.utils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\utils.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgetbase',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgetbase.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.flags',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\flags.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.markers',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\markers.py',
+   'PYMODULE'),
+  ('reportlab.graphics.widgets.signsandsymbols',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\graphics\\widgets\\signsandsymbols.py',
+   'PYMODULE'),
+  ('reportlab.lib',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.lib.PyFontify',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\PyFontify.py',
+   'PYMODULE'),
+  ('reportlab.lib.abag',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\abag.py',
+   'PYMODULE'),
+  ('reportlab.lib.arciv',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\arciv.py',
+   'PYMODULE'),
+  ('reportlab.lib.attrmap',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\attrmap.py',
+   'PYMODULE'),
+  ('reportlab.lib.boxstuff',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\boxstuff.py',
+   'PYMODULE'),
+  ('reportlab.lib.colors',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\colors.py',
+   'PYMODULE'),
+  ('reportlab.lib.corp',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\corp.py',
+   'PYMODULE'),
+  ('reportlab.lib.enums',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\enums.py',
+   'PYMODULE'),
+  ('reportlab.lib.fonts',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\fonts.py',
+   'PYMODULE'),
+  ('reportlab.lib.formatters',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\formatters.py',
+   'PYMODULE'),
+  ('reportlab.lib.geomutils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\geomutils.py',
+   'PYMODULE'),
+  ('reportlab.lib.logger',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\logger.py',
+   'PYMODULE'),
+  ('reportlab.lib.normalDate',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\normalDate.py',
+   'PYMODULE'),
+  ('reportlab.lib.pagesizes',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\pagesizes.py',
+   'PYMODULE'),
+  ('reportlab.lib.pdfencrypt',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\pdfencrypt.py',
+   'PYMODULE'),
+  ('reportlab.lib.randomtext',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\randomtext.py',
+   'PYMODULE'),
+  ('reportlab.lib.rl_accel',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_accel.py',
+   'PYMODULE'),
+  ('reportlab.lib.rl_safe_eval',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\rl_safe_eval.py',
+   'PYMODULE'),
+  ('reportlab.lib.rltempfile',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\rltempfile.py',
+   'PYMODULE'),
+  ('reportlab.lib.rparsexml',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\rparsexml.py',
+   'PYMODULE'),
+  ('reportlab.lib.sequencer',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\sequencer.py',
+   'PYMODULE'),
+  ('reportlab.lib.styles',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\styles.py',
+   'PYMODULE'),
+  ('reportlab.lib.textsplit',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\textsplit.py',
+   'PYMODULE'),
+  ('reportlab.lib.units',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\units.py',
+   'PYMODULE'),
+  ('reportlab.lib.utils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\utils.py',
+   'PYMODULE'),
+  ('reportlab.lib.validators',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\lib\\validators.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_macexpert',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_macexpert.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_macroman',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_macroman.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_pdfdoc',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_pdfdoc.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_standard',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_standard.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_symbol',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_symbol.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_winansi',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_winansi.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_enc_zapfdingbats',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_enc_zapfdingbats.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courier',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courier.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courierbold',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courierbold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courierboldoblique',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courierboldoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_courieroblique',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_courieroblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helvetica',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helvetica.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticabold',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticabold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticaboldoblique',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticaboldoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_helveticaoblique',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_helveticaoblique.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_symbol',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_symbol.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesbold',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesbold.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesbolditalic',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesbolditalic.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesitalic',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesitalic.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_timesroman',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_timesroman.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._fontdata_widths_zapfdingbats',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_fontdata_widths_zapfdingbats.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase._glyphlist',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\_glyphlist.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.acroform',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\acroform.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfdoc',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfdoc.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfmetrics',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfmetrics.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.pdfutils',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\pdfutils.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.rl_codecs',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\rl_codecs.py',
+   'PYMODULE'),
+  ('reportlab.pdfbase.ttfonts',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfbase\\ttfonts.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.canvas',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\canvas.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pathobject',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pathobject.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pdfgeom',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pdfgeom.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.pdfimages',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\pdfimages.py',
+   'PYMODULE'),
+  ('reportlab.pdfgen.textobject',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\pdfgen\\textobject.py',
+   'PYMODULE'),
+  ('reportlab.platypus',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\__init__.py',
+   'PYMODULE'),
+  ('reportlab.platypus.doctemplate',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\doctemplate.py',
+   'PYMODULE'),
+  ('reportlab.platypus.flowables',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\flowables.py',
+   'PYMODULE'),
+  ('reportlab.platypus.frames',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\frames.py',
+   'PYMODULE'),
+  ('reportlab.platypus.multicol',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\multicol.py',
+   'PYMODULE'),
+  ('reportlab.platypus.paragraph',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\paragraph.py',
+   'PYMODULE'),
+  ('reportlab.platypus.paraparser',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\paraparser.py',
+   'PYMODULE'),
+  ('reportlab.platypus.tables',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\tables.py',
+   'PYMODULE'),
+  ('reportlab.platypus.xpreformatted',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\platypus\\xpreformatted.py',
+   'PYMODULE'),
+  ('reportlab.rl_config',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\rl_config.py',
+   'PYMODULE'),
+  ('reportlab.rl_settings',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\reportlab\\rl_settings.py',
+   'PYMODULE'),
+  ('rlcompleter',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\rlcompleter.py',
+   'PYMODULE'),
+  ('runpy',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\runpy.py',
+   'PYMODULE'),
+  ('secrets',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\secrets.py',
+   'PYMODULE'),
+  ('selectors',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('shlex',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shlex.py',
+   'PYMODULE'),
+  ('shutil',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socket.py',
+   'PYMODULE'),
+  ('socketserver',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socketserver.py',
+   'PYMODULE'),
+  ('sqlite3',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sqlite3\\__init__.py',
+   'PYMODULE'),
+  ('sqlite3.__main__',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sqlite3\\__main__.py',
+   'PYMODULE'),
+  ('sqlite3.dbapi2',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sqlite3\\dbapi2.py',
+   'PYMODULE'),
+  ('sqlite3.dump',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sqlite3\\dump.py',
+   'PYMODULE'),
+  ('ssl',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('statistics',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('string',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\string.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('sysconfig',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sysconfig\\__init__.py',
+   'PYMODULE'),
+  ('tarfile',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\threading.py',
+   'PYMODULE'),
+  ('token',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\token.py',
+   'PYMODULE'),
+  ('tokenize',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tokenize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('tty',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tty.py',
+   'PYMODULE'),
+  ('typing',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\typing.py',
+   'PYMODULE'),
+  ('typing_extensions',
+   'c:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\.venv\\Lib\\site-packages\\typing_extensions.py',
+   'PYMODULE'),
+  ('unittest',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\__init__.py',
+   'PYMODULE'),
+  ('unittest._log',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\_log.py',
+   'PYMODULE'),
+  ('unittest.async_case',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\async_case.py',
+   'PYMODULE'),
+  ('unittest.case',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\case.py',
+   'PYMODULE'),
+  ('unittest.loader',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\loader.py',
+   'PYMODULE'),
+  ('unittest.main',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\main.py',
+   'PYMODULE'),
+  ('unittest.result',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\result.py',
+   'PYMODULE'),
+  ('unittest.runner',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\runner.py',
+   'PYMODULE'),
+  ('unittest.signals',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\signals.py',
+   'PYMODULE'),
+  ('unittest.suite',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\suite.py',
+   'PYMODULE'),
+  ('unittest.util',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\util.py',
+   'PYMODULE'),
+  ('urllib',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('vista',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\__init__.py',
+   'PYMODULE'),
+  ('vista.dialogoCategoria',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoCategoria.py',
+   'PYMODULE'),
+  ('vista.dialogoCliente',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoCliente.py',
+   'PYMODULE'),
+  ('vista.dialogoEmpleado',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoEmpleado.py',
+   'PYMODULE'),
+  ('vista.dialogoProducto',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoProducto.py',
+   'PYMODULE'),
+  ('vista.dialogoProveedor',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\dialogoProveedor.py',
+   'PYMODULE'),
+  ('vista.vista',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\vista.py',
+   'PYMODULE'),
+  ('vista.widgetCategorias',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetCategorias.py',
+   'PYMODULE'),
+  ('vista.widgetCierreCaja',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetCierreCaja.py',
+   'PYMODULE'),
+  ('vista.widgetClientes',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetClientes.py',
+   'PYMODULE'),
+  ('vista.widgetCompras',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetCompras.py',
+   'PYMODULE'),
+  ('vista.widgetConsultaCompras',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\vista\\widgetConsultaCompras.py',
+   'PYMODULE'),
+  ('vista.widgetConsultaVentas',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema '
+   'Inventario\\vista\\widgetConsultaVentas.py',
+   'PYMODULE'),
+  ('vista.widgetEmpleados',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetEmpleados.py',
+   'PYMODULE'),
+  ('vista.widgetProductos',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetProductos.py',
+   'PYMODULE'),
+  ('vista.widgetProveedores',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetProveedores.py',
+   'PYMODULE'),
+  ('vista.widgetReportes',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetReportes.py',
+   'PYMODULE'),
+  ('vista.widgetVentas',
+   'C:\\Users\\pablo\\OneDrive\\Documentos\\1 UDEO\\8vo semestre\\Ingenieria '
+   'de software II\\Proyecto\\Sistema Inventario\\vista\\widgetVentas.py',
+   'PYMODULE'),
+  ('webbrowser',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\webbrowser.py',
+   'PYMODULE'),
+  ('xml',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.dom',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\__init__.py',
+   'PYMODULE'),
+  ('xml.dom.NodeFilter',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\NodeFilter.py',
+   'PYMODULE'),
+  ('xml.dom.domreg',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\domreg.py',
+   'PYMODULE'),
+  ('xml.dom.expatbuilder',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\expatbuilder.py',
+   'PYMODULE'),
+  ('xml.dom.minicompat',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\minicompat.py',
+   'PYMODULE'),
+  ('xml.dom.minidom',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\minidom.py',
+   'PYMODULE'),
+  ('xml.dom.pulldom',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\pulldom.py',
+   'PYMODULE'),
+  ('xml.dom.xmlbuilder',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\dom\\xmlbuilder.py',
+   'PYMODULE'),
+  ('xml.etree',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\__init__.py',
+   'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementInclude.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\cElementTree.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xmlrpc\\__init__.py',
+   'PYMODULE'),
+  ('xmlrpc.client',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xmlrpc\\client.py',
+   'PYMODULE'),
+  ('zipfile',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\glob.py',
+   'PYMODULE'),
+  ('zipimport',
+   'C:\\Users\\pablo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipimport.py',
+   'PYMODULE')])
